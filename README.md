@@ -1,5 +1,7 @@
 # 🚕 Ola Ride Insights
 
+[![Python CI](https://github.com/arpitaengineer08-source/ola-ride-insights/actions/workflows/python-ci.yml/badge.svg)](https://github.com/arpitaengineer08-source/ola-ride-insights/actions/workflows/python-ci.yml)
+
 End-to-end ride-sharing analytics: **data cleaning → SQL → Streamlit dashboard → Power BI kit → business storytelling.**
 103,024 Bengaluru bookings (July 2024) · 7 vehicle types · 4 booking outcomes.
 
